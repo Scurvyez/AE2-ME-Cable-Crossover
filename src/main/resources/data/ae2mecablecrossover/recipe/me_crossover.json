@@ -2,9 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "redstone",
   "pattern": [
-    " CI",
+    " CC",
     "CIC",
-    "IC "
+    "CC "
   ],
   "key": {
     "C": {
