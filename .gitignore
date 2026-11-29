@@ -1,0 +1,64 @@
+
+### Gradle ###
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/**/build/
+
+### IntelliJ IDEA ###
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+!**/src/**/out/
+
+.run/
+
+### Eclipse ###
+.apt_generated
+.classpath
+.eclipse/
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+bin/
+!**/src/**/bin/
+
+### VS Code ###
+.vscode/
+
+### Operating Systems ###
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+### Minecraft Modding ###
+run/
+!**/src/**/run/
+**/src/generated/**/.cache/
+repo/
+!**/src/**/repo/
+
+### Python ###
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+### Blender ###
+*.blend[0-9]*
+*.blend@
+*.blend~
+
+### Generated Artwork ###
+/artwork/renders/
+
+### Local Configuration and Secrets ###
+.env
+.env.*
+!.env.example
+/local.properties

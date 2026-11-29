@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    " CI",
+    "CIC",
+    "IC "
+  ],
+  "key": {
+    "C": {
+      "item": "ae2:fluix_smart_dense_cable"
+    },
+    "I": {
+      "item": "ae2mecablecrossover:me_crossover"
+    }
+  },
+  "result": {
+    "id": "ae2mecablecrossover:me_dense_crossover",
+    "count": 1
+  }
+}

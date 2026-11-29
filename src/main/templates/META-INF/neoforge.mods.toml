@@ -1,0 +1,40 @@
+modLoader="javafml"
+loaderVersion="${loader_version_range}"
+license="${mod_license}"
+
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+logoFile="logo.png"
+authors="Scurvyez"
+
+description='''
+Adds compact, three-axis ME Cable Crossovers to Applied Energistics 2.
+
+Route three independent ME network paths through a single block without merging their connections.
+
+Features standard and dense crossover variants, automatic cable color inheritance, dynamic geometry, and live network diagnostics.
+'''
+
+[[dependencies.${mod_id}]]
+    modId="neoforge"
+    type="required"
+    versionRange="[${neo_version},)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="minecraft"
+    type="required"
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId = "ae2"
+    type = "required"
+    versionRange = "[${ae2_version}]"
+    ordering = "AFTER"
+    side = "BOTH"

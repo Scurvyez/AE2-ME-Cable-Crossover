@@ -1,0 +1,246 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "housing": "ae2mecablecrossover:block/crossover/dense_core",
+    "cable": "ae2mecablecrossover:block/crossover/dense_arm",
+    "particle": "#housing"
+  },
+  "elements": [
+    {
+      "from": [2, 2, 2],
+      "to": [14, 14, 14],
+      "faces": {
+        "north": {
+          "uv": [0, 0, 12, 12],
+          "texture": "#housing"
+        },
+        "south": {
+          "uv": [0, 0, 12, 12],
+          "texture": "#housing"
+        },
+        "east": {
+          "uv": [0, 0, 12, 12],
+          "texture": "#housing"
+        },
+        "west": {
+          "uv": [0, 0, 12, 12],
+          "texture": "#housing"
+        },
+        "up": {
+          "uv": [0, 0, 12, 12],
+          "texture": "#housing"
+        },
+        "down": {
+          "uv": [0, 0, 12, 12],
+          "texture": "#housing"
+        }
+      }
+    },
+    {
+      "faces": {
+        "north": {
+          "texture": "#cable",
+          "uv": [0, 0, 8, 8],
+          "tintindex": 1
+        },
+        "up": {
+          "texture": "#cable",
+          "uv": [0, 10, 8, 12],
+          "tintindex": 1
+        },
+        "down": {
+          "texture": "#cable",
+          "rotation": 180,
+          "uv": [0, 10, 8, 12],
+          "tintindex": 1
+        },
+        "east": {
+          "texture": "#cable",
+          "rotation": 90,
+          "uv": [0, 10, 8, 12],
+          "tintindex": 1
+        },
+        "west": {
+          "texture": "#cable",
+          "rotation": 270,
+          "uv": [0, 10, 8, 12],
+          "tintindex": 1
+        }
+      },
+      "from": [4, 4, 0],
+      "to": [12, 12, 2]
+    },
+    {
+      "faces": {
+        "east": {
+          "texture": "#cable",
+          "uv": [0, 0, 8, 8],
+          "tintindex": 1
+        },
+        "up": {
+          "texture": "#cable",
+          "uv": [0, 10, 8, 12],
+          "tintindex": 1,
+          "rotation": 90
+        },
+        "down": {
+          "texture": "#cable",
+          "rotation": 90,
+          "uv": [0, 10, 8, 12],
+          "tintindex": 1
+        },
+        "south": {
+          "texture": "#cable",
+          "rotation": 90,
+          "uv": [0, 10, 8, 12],
+          "tintindex": 1
+        },
+        "north": {
+          "texture": "#cable",
+          "rotation": 270,
+          "uv": [0, 10, 8, 12],
+          "tintindex": 1
+        }
+      },
+      "from": [14, 4, 4],
+      "to": [16, 12, 12]
+    },
+    {
+      "faces": {
+        "south": {
+          "texture": "#cable",
+          "uv": [0, 0, 8, 8],
+          "tintindex": 1
+        },
+        "up": {
+          "texture": "#cable",
+          "uv": [0, 10, 8, 12],
+          "tintindex": 1,
+          "rotation": 180
+        },
+        "down": {
+          "texture": "#cable",
+          "uv": [0, 10, 8, 12],
+          "tintindex": 1
+        },
+        "west": {
+          "texture": "#cable",
+          "rotation": 90,
+          "uv": [0, 10, 8, 12],
+          "tintindex": 1
+        },
+        "east": {
+          "texture": "#cable",
+          "rotation": 270,
+          "uv": [0, 10, 8, 12],
+          "tintindex": 1
+        }
+      },
+      "from": [4, 4, 14],
+      "to": [12, 12, 16]
+    },
+    {
+      "faces": {
+        "west": {
+          "texture": "#cable",
+          "uv": [0, 0, 8, 8],
+          "tintindex": 1
+        },
+        "up": {
+          "texture": "#cable",
+          "uv": [0, 10, 8, 12],
+          "tintindex": 1,
+          "rotation": 270
+        },
+        "down": {
+          "texture": "#cable",
+          "rotation": 270,
+          "uv": [0, 10, 8, 12],
+          "tintindex": 1
+        },
+        "north": {
+          "texture": "#cable",
+          "rotation": 90,
+          "uv": [0, 10, 8, 12],
+          "tintindex": 1
+        },
+        "south": {
+          "texture": "#cable",
+          "rotation": 270,
+          "uv": [0, 10, 8, 12],
+          "tintindex": 1
+        }
+      },
+      "from": [0, 4, 4],
+      "to": [2, 12, 12]
+    },
+    {
+      "faces": {
+        "down": {
+          "texture": "#cable",
+          "uv": [0, 0, 8, 8],
+          "tintindex": 1,
+          "rotation": 180
+        },
+        "north": {
+          "texture": "#cable",
+          "uv": [0, 10, 8, 12],
+          "tintindex": 1,
+          "rotation": 180
+        },
+        "south": {
+          "texture": "#cable",
+          "rotation": 180,
+          "uv": [0, 10, 8, 12],
+          "tintindex": 1
+        },
+        "east": {
+          "texture": "#cable",
+          "rotation": 180,
+          "uv": [0, 10, 8, 12],
+          "tintindex": 1
+        },
+        "west": {
+          "texture": "#cable",
+          "rotation": 180,
+          "uv": [0, 10, 8, 12],
+          "tintindex": 1
+        }
+      },
+      "from": [4, 0, 4],
+      "to": [12, 2, 12]
+    },
+    {
+      "faces": {
+        "up": {
+          "texture": "#cable",
+          "uv": [0, 0, 8, 8],
+          "tintindex": 1,
+          "rotation": 180
+        },
+        "south": {
+          "texture": "#cable",
+          "uv": [0, 10, 8, 12],
+          "tintindex": 1
+        },
+        "north": {
+          "texture": "#cable",
+          "uv": [0, 10, 8, 12],
+          "tintindex": 1
+        },
+        "east": {
+          "texture": "#cable",
+          "uv": [0, 10, 8, 12],
+          "tintindex": 1
+        },
+        "west": {
+          "texture": "#cable",
+          "uv": [0, 10, 8, 12],
+          "tintindex": 1
+        }
+      },
+      "from": [4, 14, 4],
+      "to": [12, 16, 12]
+    }
+  ]
+}

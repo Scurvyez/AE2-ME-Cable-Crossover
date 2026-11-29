@@ -1,0 +1,36 @@
+
+{
+  "block.ae2mecablecrossover.me_crossover": "ME Cable Crossover",
+  "block.ae2mecablecrossover.me_dense_crossover": "ME Dense Cable Crossover",
+
+  "itemGroup.ae2mecablecrossover.main": "AE2 ME Cable Crossover",
+
+  "gui.ae2mecablecrossover.axis.x": "X-AXIS",
+  "gui.ae2mecablecrossover.axis.y": "Y-AXIS",
+  "gui.ae2mecablecrossover.axis.z": "Z-AXIS",
+
+  "gui.ae2mecablecrossover.direction.down": "Down",
+  "gui.ae2mecablecrossover.direction.up": "Up",
+  "gui.ae2mecablecrossover.direction.north": "North",
+  "gui.ae2mecablecrossover.direction.south": "South",
+  "gui.ae2mecablecrossover.direction.east": "East",
+  "gui.ae2mecablecrossover.direction.west": "West",
+
+  "gui.ae2mecablecrossover.status.unavailable": "Unavailable",
+  "gui.ae2mecablecrossover.status.disconnected": "Disconnected",
+  "gui.ae2mecablecrossover.status.unpowered": "Unpowered",
+  "gui.ae2mecablecrossover.status.booting": "Booting",
+  "gui.ae2mecablecrossover.status.inactive": "Inactive",
+  "gui.ae2mecablecrossover.status.online": "Online",
+
+  "gui.ae2mecablecrossover.channels": "%s / %s CH",
+  "gui.ae2mecablecrossover.face": "%s: %s",
+  "gui.ae2mecablecrossover.total_utilization": "Total axis utilization",
+  "gui.ae2mecablecrossover.connected_faces": "Connected faces",
+
+  "tooltip.ae2mecablecrossover.independent_axes": "Three independent network axes",
+  "tooltip.ae2mecablecrossover.capacity": "%s channels per axis",
+  "tooltip.ae2mecablecrossover.total_capacity": "%s total nominal channel capacity",
+  "tooltip.ae2mecablecrossover.automatic_colors": "Automatically inherits connected cable colors",
+  "tooltip.ae2mecablecrossover.diagnostics": "Right-click to inspect network diagnostics"
+}

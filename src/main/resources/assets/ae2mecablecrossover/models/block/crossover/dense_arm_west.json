@@ -1,0 +1,43 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "#cable",
+    "cable": "ae2mecablecrossover:block/crossover/dense_arm"
+  },
+  "elements": [
+    {
+      "faces": {
+        "north": {
+          "texture": "#cable",
+          "uv": [0, 0, 8, 8],
+          "tintindex": 5
+        },
+        "up": {
+          "texture": "#cable",
+          "uv": [0, 10, 8, 12],
+          "tintindex": 5
+        },
+        "down": {
+          "texture": "#cable",
+          "rotation": 180,
+          "uv": [0, 10, 8, 12],
+          "tintindex": 5
+        },
+        "east": {
+          "texture": "#cable",
+          "rotation": 90,
+          "uv": [0, 10, 8, 12],
+          "tintindex": 5
+        },
+        "west": {
+          "texture": "#cable",
+          "rotation": 270,
+          "uv": [0, 10, 8, 12],
+          "tintindex": 5
+        }
+      },
+      "from": [4, 4, 0],
+      "to": [12, 12, 2]
+    }
+  ]
+}
