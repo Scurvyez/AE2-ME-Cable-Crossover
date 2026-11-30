@@ -1,5 +1,8 @@
 # AE2 ME Cable Crossover
 
+[![CurseForge](https://img.shields.io/badge/CurseForge-Download-F16436?style=for-the-badge&logo=curseforge&logoColor=white)](https://www.curseforge.com/minecraft/mc-mods/ae2-me-cable-crossover)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support_Me-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/stevez)
+
 **Three independent network paths. One block.**
 
 AE2 ME Cable Crossover is an addon for Applied Energistics 2 that introduces compact, three-axis ME cable crossovers, allowing multiple network paths to intersect within a single block without merging their connections.
@@ -53,6 +56,11 @@ Crossovers also support connections downstream of ME P2P tunnels.
 | NeoForge | 21.1.224 |
 | Applied Energistics 2 | 19.2.17 |
 | Java | 21 |
+
+## Downloads
+
+- [CurseForge](https://www.curseforge.com/minecraft/mc-mods/ae2-me-cable-crossover)
+- [GitHub Releases](https://github.com/Scurvyez/AE2-ME-Cable-Crossover/releases/latest)
 
 ## Installation
 
